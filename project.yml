@@ -1,0 +1,74 @@
+name: Spotify
+options:
+  postGenCommand: pod install
+  bundleIdPrefix: com.fanyli
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: 7L85RBZCY7
+    CODE_SIGN_STYLE: Automatic
+targets:
+  Spotify:
+    type: application
+    platform: iOS
+    sources:
+      - path: Spotify
+        excludes: [Simulator.entitlements]
+    preBuildScripts:
+      - name: Configure local API host
+        script: /bin/sh "$SRCROOT/scripts/write-api-host.sh"
+        basedOnDependencyAnalysis: false
+        outputFiles: ["$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/NCMHost.txt"]
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: com.fanyli.spotify
+        "CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]": Spotify/Simulator.entitlements
+        INFOPLIST_FILE: Spotify/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+  SpotifyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: SpotifyTests
+        excludes: [UI]
+    dependencies:
+      - target: Spotify
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fanyli.spotify.tests
+        GENERATE_INFOPLIST_FILE: YES
+  SpotifyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SpotifyTests/UI]
+    dependencies:
+      - target: Spotify
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fanyli.spotify.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Spotify:
+    build:
+      targets:
+        Spotify: all
+        SpotifyTests: [test]
+    run:
+      config: Debug
+      preActions: &startLocalAPI
+        - name: Start local music API
+          settingsTarget: Spotify
+          script: /bin/sh "$SRCROOT/scripts/start-local-api.sh"
+    test:
+      targets: [SpotifyTests, SpotifyUITests]
+  Spotify Fast Run:
+    build:
+      targets:
+        Spotify: [run]
+    run:
+      config: Debug
+      debugEnabled: false
+      preActions: *startLocalAPI

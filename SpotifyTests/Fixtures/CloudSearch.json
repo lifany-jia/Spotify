@@ -1,0 +1,27 @@
+{
+  "code": 200,
+  "result": {
+    "songCount": 2,
+    "songs": [
+      {
+        "id": 4567890123,
+        "name": "窗边",
+        "ar": [
+          { "id": 101, "name": "海盐电台" },
+          { "id": 102, "name": "周屿" }
+        ],
+        "al": {
+          "id": 201,
+          "name": "潮汐",
+          "picUrl": "http://example.com/album.jpg?size=300"
+        }
+      },
+      {
+        "id": 4567890124,
+        "name": "夜车",
+        "ar": [],
+        "al": null
+      }
+    ]
+  }
+}

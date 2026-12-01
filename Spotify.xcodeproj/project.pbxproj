@@ -1,0 +1,1108 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A512C5A5BCDF0B939BDC06 /* SearchKeywordCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C719A52A5B7E542B5D8E74CC /* SearchKeywordCell.m */; };
+		029BD09CD340E5A588BCBE41 /* SearchRequestCoordinator.m in Sources */ = {isa = PBXBuildFile; fileRef = D2A941ACB9F15448605EC018 /* SearchRequestCoordinator.m */; };
+		0746970F7431023FAA2B1C0A /* NowPlayingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5118D7E4B0E82239466C1E6 /* NowPlayingViewController.m */; };
+		0854E9D32E4098A7603337AB /* SearchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E4F694E07CE8E43AD854755 /* SearchViewController.m */; };
+		09E53384EE6E1B22088BC590 /* SpotifyTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = DAEFA73538F075AE5B715CF6 /* SpotifyTheme.m */; };
+		0B3DDE8D22484AF762349D21 /* PlaylistPickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 409EAC93C0FDAABF1182F551 /* PlaylistPickerViewController.m */; };
+		0B6E5AD6C9850FCBB2DC4689 /* FakePlaybackService.m in Sources */ = {isa = PBXBuildFile; fileRef = 294E2B4DDBB41F3C33F77404 /* FakePlaybackService.m */; };
+		0EA39BCE240330AEAB8CF657 /* NCMLibraryService.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A0C38BC8A66161470C24194 /* NCMLibraryService.m */; };
+		16EFB98150C6025DC2BB2F7D /* SearchFilterBar.m in Sources */ = {isa = PBXBuildFile; fileRef = A14C3B0B57EE7ADAAFD7062C /* SearchFilterBar.m */; };
+		170151FE2DD613F603C75114 /* SearchRepository.m in Sources */ = {isa = PBXBuildFile; fileRef = 807E9B57B423E6A2D002FF42 /* SearchRepository.m */; };
+		201B1E4AE61362CB3F0A9880 /* NCMLikedSongsRepository.m in Sources */ = {isa = PBXBuildFile; fileRef = 80F0D4695C3AA66FD7BB3B1E /* NCMLikedSongsRepository.m */; };
+		248D7008A1848750C0ECEFFB /* WelcomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3079130801B126D44CD67B19 /* WelcomeViewController.m */; };
+		277FE7D85C59B13035911F2F /* NCMSearchModels.m in Sources */ = {isa = PBXBuildFile; fileRef = 098847C280A994317F916ED1 /* NCMSearchModels.m */; };
+		2A519F254668E93E9372C556 /* SearchRequestCoordinatorTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9B3ED1B55630F9BA6D89B3CD /* SearchRequestCoordinatorTests.m */; };
+		2C1E123AC466DBC7183BD26E /* LibraryStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 08982002603E879A94DD95E7 /* LibraryStore.m */; };
+		2E380E5D469FFDABBF8BDC0D /* SearchItemCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DCC33BDC587472A10F786045 /* SearchItemCell.m */; };
+		3AC1822271334034362E7C17 /* AuthFormView.m in Sources */ = {isa = PBXBuildFile; fileRef = 45C7B680BCF619DEE9B5A953 /* AuthFormView.m */; };
+		3C59A970611FA8B3BAE8B1C1 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 108B5F2737B6B8BCF9E36DB4 /* SceneDelegate.m */; };
+		3EF9FC71650E472662FCB937 /* SpotifyTests.m in Sources */ = {isa = PBXBuildFile; fileRef = F59ECA8EDB57CE5BC4F80C2A /* SpotifyTests.m */; };
+		412F3F638425C8988187D12F /* PlayerProgressControl.m in Sources */ = {isa = PBXBuildFile; fileRef = DC68BE836ED5C3B0578E33A3 /* PlayerProgressControl.m */; };
+		43CCF92C265C2E520DAF8990 /* LyricAudioMeter.m in Sources */ = {isa = PBXBuildFile; fileRef = 31F6F8995736A72C53A86F37 /* LyricAudioMeter.m */; };
+		460F2288334CACCD01A8F1D1 /* PlayerUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DB3DB671CA89FBB5BA560B4 /* PlayerUITests.m */; };
+		461CAD0D0734BA52DF31E14F /* CloudSearch.json in Resources */ = {isa = PBXBuildFile; fileRef = D94A933A88039140BCFBBDAA /* CloudSearch.json */; };
+		4CDD49FB1C14D34AF360FE27 /* MiniPlayerView.m in Sources */ = {isa = PBXBuildFile; fileRef = 49BF36262B9EFA12A19704AF /* MiniPlayerView.m */; };
+		53D01CA0AD2D673ADDA36BDD /* HomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 54762C52604EF03EA2DE4227 /* HomeViewController.m */; };
+		5B067AE9EE6F67D7BA6BEF70 /* PlayerSheetController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FD492A000C2D570EE6CE4AB /* PlayerSheetController.m */; };
+		5D151F17D64AF44409EFA72B /* ProfileViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B47B161B5B2FB6560680D53 /* ProfileViewController.m */; };
+		5D2F6C64DA3B9A2EE2F330A9 /* PlayerLyricsController.m in Sources */ = {isa = PBXBuildFile; fileRef = 15434128B4C1FB7B2BD7FDA0 /* PlayerLyricsController.m */; };
+		5DC21F69DB20B6C6EA645BEA /* SearchBrowseView.m in Sources */ = {isa = PBXBuildFile; fileRef = 90BEA7113382E66520B9D97A /* SearchBrowseView.m */; };
+		5E9880A340F0E4193B12201F /* libPods-Spotify.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 75BEABCB6060C012EEAF9529 /* libPods-Spotify.a */; };
+		601F253861AC3C5B7212B0F6 /* NCMAccountTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 766E74F58D79E5C9F1CEFA4C /* NCMAccountTests.m */; };
+		6318B4FB57EED7F5AE41ACFD /* LibraryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D5694517B7A977A00B86E0D /* LibraryViewController.m */; };
+		6426F12E841393A861FA92F3 /* NCMSearchService.m in Sources */ = {isa = PBXBuildFile; fileRef = 52A476A7DBCBA2284DBF8319 /* NCMSearchService.m */; };
+		662A248529611834E85F2F02 /* SearchUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = E8BD83D27BFC9B855128712D /* SearchUITests.m */; };
+		68642D0EB8674519174C749F /* MediaRepository.m in Sources */ = {isa = PBXBuildFile; fileRef = BE13420B304393B1280E3300 /* MediaRepository.m */; };
+		6AC732C9957F58119C357A67 /* SearchListStatusView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3091E03E540B6509CD0D23A6 /* SearchListStatusView.m */; };
+		735CA413AE050A28B3471BA4 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = BC087C620E493AE804DF7D34 /* main.m */; };
+		7D1D7329C25456BC9CF2279F /* PlayerArtworkView.m in Sources */ = {isa = PBXBuildFile; fileRef = A96E059F837AE2DAA16D04F6 /* PlayerArtworkView.m */; };
+		7FE196DE4230C554BEFDCF7D /* SpotifyFilterButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 84A4693C424A55ADE1B99AF9 /* SpotifyFilterButton.m */; };
+		8143243B8660A9623734C1FA /* SearchItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 3FE88DCB0479527F3F8010BA /* SearchItem.m */; };
+		87EE916C764BD773C548F7BC /* MediaRepositoryTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D921A35AE112F33CA4FED0F /* MediaRepositoryTests.m */; };
+		8CB5C55DE8BF41A278A8ADDC /* NCMCookieStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 89AC69D5C1C2C5D6027F4CE2 /* NCMCookieStore.m */; };
+		8D6B16A484810930A646A031 /* HomeFilterBar.m in Sources */ = {isa = PBXBuildFile; fileRef = 471513C4312DE6FA5732895A /* HomeFilterBar.m */; };
+		8F42068F91A6C4999D2C5C60 /* NCMAccountService.m in Sources */ = {isa = PBXBuildFile; fileRef = C9C08A77A8D6BA15FAA5D68A /* NCMAccountService.m */; };
+		9465FED98A58A3CF60B66C97 /* PlaybackService.m in Sources */ = {isa = PBXBuildFile; fileRef = 97E98F96944E2F1351C9BCD8 /* PlaybackService.m */; };
+		97AC2282FCA982D8D31D0B30 /* PlayerTransitionController.m in Sources */ = {isa = PBXBuildFile; fileRef = 13C9A828C9D82B49A5134CC4 /* PlayerTransitionController.m */; };
+		9CDE9AF7BD28047A75A40BD9 /* LibrarySearch.m in Sources */ = {isa = PBXBuildFile; fileRef = EF908FCD290F9D0360F27630 /* LibrarySearch.m */; };
+		A84FA55A37D751A1CAA76D90 /* NCMSongSearchTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 5A5A8E96789D2CD3E95CD838 /* NCMSongSearchTests.m */; };
+		AD4FC7A14519C6EBD31DD2D4 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 038427986920CB7C3617EA4C /* ViewController.m */; };
+		B047E7D4F3079A3C622FC87A /* AuthFormViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = FF35FB620E5646A7E21A4647 /* AuthFormViewController.m */; };
+		B0CB8AA02232537764D78016 /* AuthAvatarView.m in Sources */ = {isa = PBXBuildFile; fileRef = 4344AB83A86801E3794C982D /* AuthAvatarView.m */; };
+		B10F09437A6379E525495B17 /* LibraryEntryCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 3627BBA265D3C1D5B39A36A9 /* LibraryEntryCell.m */; };
+		B268F762E2DD562D285068A5 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 68686DEBE75E0761494EDBE4 /* AppDelegate.m */; };
+		B37F38A32D57A9B254FF769D /* RootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 858884EB2303BD05938EA47B /* RootViewController.m */; };
+		B5C40DEFC8B6C40F62325339 /* NCMQRLoginFlow.m in Sources */ = {isa = PBXBuildFile; fileRef = D63F855173ADF1A64ABA9800 /* NCMQRLoginFlow.m */; };
+		B959D5AB397B2E5BCBDD812A /* LocalAuthService.m in Sources */ = {isa = PBXBuildFile; fileRef = D646FE5F936A47748BDA43C7 /* LocalAuthService.m */; };
+		BC431DBC5E1DADE3FE35166F /* LibraryStoreTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A64B2438B04729F2386AF419 /* LibraryStoreTests.m */; };
+		BE24F06622D45EA1BC924668 /* NCMQRLoginViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 540BAAAEBC6726357E93DAF8 /* NCMQRLoginViewController.m */; };
+		C2A04067A708E8F1586A4ACE /* Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49673F850FE3F6D54223267F /* Brand.xcassets */; };
+		D054F7983706FA09822F0440 /* NCMAPIClient.m in Sources */ = {isa = PBXBuildFile; fileRef = D9E519E4E2588754FC11DECE /* NCMAPIClient.m */; };
+		D13C486AC63B7B09A83ACB8C /* LocalAuthServiceTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 4C2A9BC3DA0243BC7A9EA1E4 /* LocalAuthServiceTests.m */; };
+		D1A71F68AF2B6FE5119D0FCA /* LibraryDiscoveryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8EE8D6664B88E8A1822452D6 /* LibraryDiscoveryController.m */; };
+		D96501644CF905ACED125FD8 /* AuthUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A289801182B08EFFC72153 /* AuthUITests.m */; };
+		DEECFB8858E16AEBC036D42F /* PlaybackQueueTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A69ABEA8082AB32C81F1AFD /* PlaybackQueueTests.m */; };
+		E276BE0CC86CB66DE5F3E5B2 /* PlaylistHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A82E06E801B261A8FFAEFC /* PlaylistHeaderView.m */; };
+		E4BCF71F40536A9CA62E3BB7 /* AuthSecretStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 7D311D3229EA115C7B0F8C4D /* AuthSecretStore.m */; };
+		E5E8BA5B6C8112FB2B025723 /* SystemMusicSession.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A5E2856F9266AD87926069F /* SystemMusicSession.m */; };
+		EFB45DE4846834E452F9B0C0 /* LibraryDrawerController.m in Sources */ = {isa = PBXBuildFile; fileRef = C1FA5AA788F124A4C5CBAF3C /* LibraryDrawerController.m */; };
+		F04D09A3601CEBA09360790B /* AuthCredential.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E02A8EEB0A86920ED5DFCBA /* AuthCredential.m */; };
+		F128B0910B4985FE5856CA27 /* PlayerArtistCard.m in Sources */ = {isa = PBXBuildFile; fileRef = BD3800347C1DECDBD94A4544 /* PlayerArtistCard.m */; };
+		F44FFC62F5917466ED5C3252 /* PlayerTimerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 84C5A7B8FAF043386AF460BB /* PlayerTimerController.m */; };
+		F95D097089CDC4B72FB96059 /* FakeSearchService.m in Sources */ = {isa = PBXBuildFile; fileRef = A2C57BFCF7F57483AECFB0EF /* FakeSearchService.m */; };
+		FA037F74CC49E2E3E12CEDB8 /* NCMPlaylistRepository.m in Sources */ = {isa = PBXBuildFile; fileRef = 769074908F8299B116A5E608 /* NCMPlaylistRepository.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		22226B2AA71BB20EB9A2365E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 14504BF61CB0D7D8671AA52F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8569F695371BD26E3EF8CDA0;
+			remoteInfo = Spotify;
+		};
+		B0305809C8D96066183EF6A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 14504BF61CB0D7D8671AA52F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8569F695371BD26E3EF8CDA0;
+			remoteInfo = Spotify;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0041B10EECA8762DFEF3C9F3 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		018042450F2BB0B40E69AA4E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		03503BED29AF4955AA182952 /* NCMLikedSongsRepository.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMLikedSongsRepository.h; sourceTree = "<group>"; };
+		038427986920CB7C3617EA4C /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		03886D2925DAA62E5B95B300 /* MiniPlayerView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MiniPlayerView.h; sourceTree = "<group>"; };
+		08982002603E879A94DD95E7 /* LibraryStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryStore.m; sourceTree = "<group>"; };
+		098847C280A994317F916ED1 /* NCMSearchModels.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMSearchModels.m; sourceTree = "<group>"; };
+		09C5D98E08FBEDF8CE252DBD /* Pods-Spotify.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify.debug.xcconfig"; path = "Target Support Files/Pods-Spotify/Pods-Spotify.debug.xcconfig"; sourceTree = "<group>"; };
+		0A0C38BC8A66161470C24194 /* NCMLibraryService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMLibraryService.m; sourceTree = "<group>"; };
+		0A5E2856F9266AD87926069F /* SystemMusicSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SystemMusicSession.m; sourceTree = "<group>"; };
+		0A69ABEA8082AB32C81F1AFD /* PlaybackQueueTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlaybackQueueTests.m; sourceTree = "<group>"; };
+		0B47B161B5B2FB6560680D53 /* ProfileViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ProfileViewController.m; sourceTree = "<group>"; };
+		0D5694517B7A977A00B86E0D /* LibraryViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryViewController.m; sourceTree = "<group>"; };
+		0F3ED7147BAF69B817902DB6 /* LyricAudioMeter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LyricAudioMeter.h; sourceTree = "<group>"; };
+		108B5F2737B6B8BCF9E36DB4 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		11E921BEE1996059A4B3EECD /* ProfileViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ProfileViewController.h; sourceTree = "<group>"; };
+		131505DEE1478A8ADAF2689C /* LibraryDiscoveryController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibraryDiscoveryController.h; sourceTree = "<group>"; };
+		13C9A828C9D82B49A5134CC4 /* PlayerTransitionController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerTransitionController.m; sourceTree = "<group>"; };
+		15434128B4C1FB7B2BD7FDA0 /* PlayerLyricsController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerLyricsController.m; sourceTree = "<group>"; };
+		17C44D5E3823E3F04995AFB1 /* SystemMusicSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SystemMusicSession.h; sourceTree = "<group>"; };
+		21288BD74A76F482D52E281D /* SearchListStatusView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchListStatusView.h; sourceTree = "<group>"; };
+		2860F72AD5ADE7ABA5B7C161 /* SpotifyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpotifyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		294E2B4DDBB41F3C33F77404 /* FakePlaybackService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FakePlaybackService.m; sourceTree = "<group>"; };
+		2BF896AF4B45BA71B3DC7F01 /* WelcomeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WelcomeViewController.h; sourceTree = "<group>"; };
+		2DB3DB671CA89FBB5BA560B4 /* PlayerUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerUITests.m; sourceTree = "<group>"; };
+		2E4F694E07CE8E43AD854755 /* SearchViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchViewController.m; sourceTree = "<group>"; };
+		3079130801B126D44CD67B19 /* WelcomeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WelcomeViewController.m; sourceTree = "<group>"; };
+		3091E03E540B6509CD0D23A6 /* SearchListStatusView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchListStatusView.m; sourceTree = "<group>"; };
+		31F6F8995736A72C53A86F37 /* LyricAudioMeter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LyricAudioMeter.m; sourceTree = "<group>"; };
+		34B1B6A750EE1EC8346DC4B8 /* AuthSecretStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthSecretStore.h; sourceTree = "<group>"; };
+		3627BBA265D3C1D5B39A36A9 /* LibraryEntryCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryEntryCell.m; sourceTree = "<group>"; };
+		3A692C44A704B8266581CA19 /* LocalAuthService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LocalAuthService.h; sourceTree = "<group>"; };
+		3DD682FD965B083364CCC05C /* HomeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HomeViewController.h; sourceTree = "<group>"; };
+		3F24054837D676052E0AD7E8 /* AuthFormViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthFormViewController.h; sourceTree = "<group>"; };
+		3FD492A000C2D570EE6CE4AB /* PlayerSheetController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerSheetController.m; sourceTree = "<group>"; };
+		3FE88DCB0479527F3F8010BA /* SearchItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchItem.m; sourceTree = "<group>"; };
+		409EAC93C0FDAABF1182F551 /* PlaylistPickerViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlaylistPickerViewController.m; sourceTree = "<group>"; };
+		413CBF8A76691CF2D8D72914 /* PlaybackService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlaybackService.h; sourceTree = "<group>"; };
+		4344AB83A86801E3794C982D /* AuthAvatarView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthAvatarView.m; sourceTree = "<group>"; };
+		45C7B680BCF619DEE9B5A953 /* AuthFormView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthFormView.m; sourceTree = "<group>"; };
+		471513C4312DE6FA5732895A /* HomeFilterBar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HomeFilterBar.m; sourceTree = "<group>"; };
+		4745655BD7AAD175CD1D600A /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		48FDEA0DFE46708ADE1E29BD /* RootViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RootViewController.h; sourceTree = "<group>"; };
+		49673F850FE3F6D54223267F /* Brand.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Brand.xcassets; sourceTree = "<group>"; };
+		49BF36262B9EFA12A19704AF /* MiniPlayerView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MiniPlayerView.m; sourceTree = "<group>"; };
+		4C2A9BC3DA0243BC7A9EA1E4 /* LocalAuthServiceTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LocalAuthServiceTests.m; sourceTree = "<group>"; };
+		504007F89A419F3D6E5DA21F /* NCMSearchModels.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMSearchModels.h; sourceTree = "<group>"; };
+		50742995E9B3CC7C7F382FE7 /* FakeSearchService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FakeSearchService.h; sourceTree = "<group>"; };
+		521CACD18AF1FAA04F399794 /* PlayerArtworkView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerArtworkView.h; sourceTree = "<group>"; };
+		52A476A7DBCBA2284DBF8319 /* NCMSearchService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMSearchService.m; sourceTree = "<group>"; };
+		540BAAAEBC6726357E93DAF8 /* NCMQRLoginViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMQRLoginViewController.m; sourceTree = "<group>"; };
+		54762C52604EF03EA2DE4227 /* HomeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HomeViewController.m; sourceTree = "<group>"; };
+		58C5722EA647598551BEBADE /* SearchFilterBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchFilterBar.h; sourceTree = "<group>"; };
+		59DC9D3C0A4AA5430DA66C47 /* AuthCredential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthCredential.h; sourceTree = "<group>"; };
+		5A5A8E96789D2CD3E95CD838 /* NCMSongSearchTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMSongSearchTests.m; sourceTree = "<group>"; };
+		5C0F5B8DFDF62981C493FC96 /* PlayerProgressControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerProgressControl.h; sourceTree = "<group>"; };
+		6073BC002DA475F0570CCFE3 /* LibraryViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibraryViewController.h; sourceTree = "<group>"; };
+		68686DEBE75E0761494EDBE4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		69A82E06E801B261A8FFAEFC /* PlaylistHeaderView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlaylistHeaderView.m; sourceTree = "<group>"; };
+		6D73726D3256FD725FA758A3 /* NCMQRLoginViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMQRLoginViewController.h; sourceTree = "<group>"; };
+		6DD9F44F06ABEED157E2F908 /* SearchKeywordCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchKeywordCell.h; sourceTree = "<group>"; };
+		721D6D9969B3DEC262F1EEC9 /* SearchItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchItem.h; sourceTree = "<group>"; };
+		725F906FF47F1103DB54BA29 /* PlayerTransitionController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerTransitionController.h; sourceTree = "<group>"; };
+		75BEABCB6060C012EEAF9529 /* libPods-Spotify.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Spotify.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		766E74F58D79E5C9F1CEFA4C /* NCMAccountTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMAccountTests.m; sourceTree = "<group>"; };
+		769074908F8299B116A5E608 /* NCMPlaylistRepository.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMPlaylistRepository.m; sourceTree = "<group>"; };
+		7A68A51DAA23ABCCCA0DD4C0 /* PlaylistHeaderView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlaylistHeaderView.h; sourceTree = "<group>"; };
+		7D311D3229EA115C7B0F8C4D /* AuthSecretStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthSecretStore.m; sourceTree = "<group>"; };
+		7E280E7ECB68258F890C6CD6 /* Spotify.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Spotify.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		807E9B57B423E6A2D002FF42 /* SearchRepository.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchRepository.m; sourceTree = "<group>"; };
+		80F0D4695C3AA66FD7BB3B1E /* NCMLikedSongsRepository.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMLikedSongsRepository.m; sourceTree = "<group>"; };
+		836AF65DDA9AF45DE8407B10 /* NCMPlaylistRepository.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMPlaylistRepository.h; sourceTree = "<group>"; };
+		84A4693C424A55ADE1B99AF9 /* SpotifyFilterButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SpotifyFilterButton.m; sourceTree = "<group>"; };
+		84C5A7B8FAF043386AF460BB /* PlayerTimerController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerTimerController.m; sourceTree = "<group>"; };
+		8539ED8CD4866F4D46519F27 /* NCMSearchService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMSearchService.h; sourceTree = "<group>"; };
+		858884EB2303BD05938EA47B /* RootViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RootViewController.m; sourceTree = "<group>"; };
+		86818B4923CC9387E83CFD79 /* LibrarySearch.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibrarySearch.h; sourceTree = "<group>"; };
+		89AC69D5C1C2C5D6027F4CE2 /* NCMCookieStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMCookieStore.m; sourceTree = "<group>"; };
+		8E02A8EEB0A86920ED5DFCBA /* AuthCredential.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthCredential.m; sourceTree = "<group>"; };
+		8EE8D6664B88E8A1822452D6 /* LibraryDiscoveryController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryDiscoveryController.m; sourceTree = "<group>"; };
+		90BEA7113382E66520B9D97A /* SearchBrowseView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchBrowseView.m; sourceTree = "<group>"; };
+		91644ADC9242ECBCC896C925 /* MediaRepository.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MediaRepository.h; sourceTree = "<group>"; };
+		957FFDC54BC6DE88AB765C3E /* SpotifyTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpotifyTheme.h; sourceTree = "<group>"; };
+		9597FC0D8A725146AA961702 /* LibraryDrawerController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibraryDrawerController.h; sourceTree = "<group>"; };
+		97E98F96944E2F1351C9BCD8 /* PlaybackService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlaybackService.m; sourceTree = "<group>"; };
+		993BC2626C2DC25B91AECAE1 /* SearchViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchViewController.h; sourceTree = "<group>"; };
+		9B3ED1B55630F9BA6D89B3CD /* SearchRequestCoordinatorTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchRequestCoordinatorTests.m; sourceTree = "<group>"; };
+		9C5D261841F65C7EBC8ADA10 /* PlaylistPickerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlaylistPickerViewController.h; sourceTree = "<group>"; };
+		9D921A35AE112F33CA4FED0F /* MediaRepositoryTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MediaRepositoryTests.m; sourceTree = "<group>"; };
+		A14C3B0B57EE7ADAAFD7062C /* SearchFilterBar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchFilterBar.m; sourceTree = "<group>"; };
+		A15A50A8EECFDBAC67854957 /* PlayerTimerController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerTimerController.h; sourceTree = "<group>"; };
+		A24B7E9D5944A5BF74CEE83A /* SearchBrowseView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchBrowseView.h; sourceTree = "<group>"; };
+		A2C57BFCF7F57483AECFB0EF /* FakeSearchService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FakeSearchService.m; sourceTree = "<group>"; };
+		A64B2438B04729F2386AF419 /* LibraryStoreTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryStoreTests.m; sourceTree = "<group>"; };
+		A96E059F837AE2DAA16D04F6 /* PlayerArtworkView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerArtworkView.m; sourceTree = "<group>"; };
+		B1F6EF7ABAEDB7D43C08E75E /* SpotifyFilterButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpotifyFilterButton.h; sourceTree = "<group>"; };
+		B2B60079F66A909218EF4D92 /* PlayerSheetController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerSheetController.h; sourceTree = "<group>"; };
+		B4C49ECC3AF5F803755568A3 /* NCMQRLoginFlow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMQRLoginFlow.h; sourceTree = "<group>"; };
+		B5E5139D4D1CB9094AEC9E8E /* LibraryStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibraryStore.h; sourceTree = "<group>"; };
+		BC087C620E493AE804DF7D34 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		BD3800347C1DECDBD94A4544 /* PlayerArtistCard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerArtistCard.m; sourceTree = "<group>"; };
+		BE13420B304393B1280E3300 /* MediaRepository.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MediaRepository.m; sourceTree = "<group>"; };
+		BE26E9F37B9CEE9406AFB96F /* SearchRequestCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchRequestCoordinator.h; sourceTree = "<group>"; };
+		C0CEAD86CEDDE9AE75CEA506 /* LibraryEntryCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibraryEntryCell.h; sourceTree = "<group>"; };
+		C1FA5AA788F124A4C5CBAF3C /* LibraryDrawerController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibraryDrawerController.m; sourceTree = "<group>"; };
+		C2AAC17B8F7E257F69F7A7E6 /* AuthService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthService.h; sourceTree = "<group>"; };
+		C719A52A5B7E542B5D8E74CC /* SearchKeywordCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchKeywordCell.m; sourceTree = "<group>"; };
+		C9C08A77A8D6BA15FAA5D68A /* NCMAccountService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMAccountService.m; sourceTree = "<group>"; };
+		CB7E651B9949F417038AA112 /* NCMAccountService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMAccountService.h; sourceTree = "<group>"; };
+		CCE6975AB70C97A9E1968B66 /* SearchRepository.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchRepository.h; sourceTree = "<group>"; };
+		CD9C1ACDE533A291AD6FF448 /* AuthAvatarView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthAvatarView.h; sourceTree = "<group>"; };
+		CEA5456AE2E5C97E45CB00D3 /* AuthFormView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthFormView.h; sourceTree = "<group>"; };
+		D239AE45B47C1F6C4653FE79 /* NowPlayingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NowPlayingViewController.h; sourceTree = "<group>"; };
+		D2A941ACB9F15448605EC018 /* SearchRequestCoordinator.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchRequestCoordinator.m; sourceTree = "<group>"; };
+		D44AC99EB617415C17B22547 /* HomeFilterBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HomeFilterBar.h; sourceTree = "<group>"; };
+		D63F855173ADF1A64ABA9800 /* NCMQRLoginFlow.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMQRLoginFlow.m; sourceTree = "<group>"; };
+		D646FE5F936A47748BDA43C7 /* LocalAuthService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LocalAuthService.m; sourceTree = "<group>"; };
+		D94A933A88039140BCFBBDAA /* CloudSearch.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = CloudSearch.json; sourceTree = "<group>"; };
+		D9E519E4E2588754FC11DECE /* NCMAPIClient.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NCMAPIClient.m; sourceTree = "<group>"; };
+		DAAE01AE5D2432899A0802B3 /* Pods-Spotify.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify.release.xcconfig"; path = "Target Support Files/Pods-Spotify/Pods-Spotify.release.xcconfig"; sourceTree = "<group>"; };
+		DAEFA73538F075AE5B715CF6 /* SpotifyTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SpotifyTheme.m; sourceTree = "<group>"; };
+		DB2BBD29EDB486CE7AA403DE /* SpotifyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpotifyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC68BE836ED5C3B0578E33A3 /* PlayerProgressControl.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlayerProgressControl.m; sourceTree = "<group>"; };
+		DCC33BDC587472A10F786045 /* SearchItemCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchItemCell.m; sourceTree = "<group>"; };
+		E2F2B5F3A9B2932A065287A9 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		E5118D7E4B0E82239466C1E6 /* NowPlayingViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NowPlayingViewController.m; sourceTree = "<group>"; };
+		E5C08BBAC6F55156159B5E7B /* SearchItemCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchItemCell.h; sourceTree = "<group>"; };
+		E83E79DE481B89BD2275CDA4 /* NCMAPIClient.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMAPIClient.h; sourceTree = "<group>"; };
+		E863AAE246D246AC04CA17B6 /* NCMCookieStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMCookieStore.h; sourceTree = "<group>"; };
+		E8BD83D27BFC9B855128712D /* SearchUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchUITests.m; sourceTree = "<group>"; };
+		EF80BF0EFED28126C8E707FD /* PlayerArtistCard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerArtistCard.h; sourceTree = "<group>"; };
+		EF908FCD290F9D0360F27630 /* LibrarySearch.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibrarySearch.m; sourceTree = "<group>"; };
+		F0FD98CF4FD0DC6936588D70 /* FakePlaybackService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FakePlaybackService.h; sourceTree = "<group>"; };
+		F1A289801182B08EFFC72153 /* AuthUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthUITests.m; sourceTree = "<group>"; };
+		F3587D69846326D000FA6F12 /* NCMLibraryService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NCMLibraryService.h; sourceTree = "<group>"; };
+		F59ECA8EDB57CE5BC4F80C2A /* SpotifyTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SpotifyTests.m; sourceTree = "<group>"; };
+		F8E48ED505C41CDF6B45533D /* SearchService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchService.h; sourceTree = "<group>"; };
+		FE3EEB29D0CC3C897A3DE84C /* PlayerLyricsController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlayerLyricsController.h; sourceTree = "<group>"; };
+		FF35FB620E5646A7E21A4647 /* AuthFormViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthFormViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6B8A3F8717E743197AD31048 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E9880A340F0E4193B12201F /* libPods-Spotify.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		040138487A5CD42ED5F4D713 /* Welcome */ = {
+			isa = PBXGroup;
+			children = (
+				2BF896AF4B45BA71B3DC7F01 /* WelcomeViewController.h */,
+				3079130801B126D44CD67B19 /* WelcomeViewController.m */,
+			);
+			path = Welcome;
+			sourceTree = "<group>";
+		};
+		0885838D90D51387CF6751F1 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				50742995E9B3CC7C7F382FE7 /* FakeSearchService.h */,
+				A2C57BFCF7F57483AECFB0EF /* FakeSearchService.m */,
+				504007F89A419F3D6E5DA21F /* NCMSearchModels.h */,
+				098847C280A994317F916ED1 /* NCMSearchModels.m */,
+				8539ED8CD4866F4D46519F27 /* NCMSearchService.h */,
+				52A476A7DBCBA2284DBF8319 /* NCMSearchService.m */,
+				A24B7E9D5944A5BF74CEE83A /* SearchBrowseView.h */,
+				90BEA7113382E66520B9D97A /* SearchBrowseView.m */,
+				58C5722EA647598551BEBADE /* SearchFilterBar.h */,
+				A14C3B0B57EE7ADAAFD7062C /* SearchFilterBar.m */,
+				721D6D9969B3DEC262F1EEC9 /* SearchItem.h */,
+				3FE88DCB0479527F3F8010BA /* SearchItem.m */,
+				E5C08BBAC6F55156159B5E7B /* SearchItemCell.h */,
+				DCC33BDC587472A10F786045 /* SearchItemCell.m */,
+				6DD9F44F06ABEED157E2F908 /* SearchKeywordCell.h */,
+				C719A52A5B7E542B5D8E74CC /* SearchKeywordCell.m */,
+				21288BD74A76F482D52E281D /* SearchListStatusView.h */,
+				3091E03E540B6509CD0D23A6 /* SearchListStatusView.m */,
+				CCE6975AB70C97A9E1968B66 /* SearchRepository.h */,
+				807E9B57B423E6A2D002FF42 /* SearchRepository.m */,
+				BE26E9F37B9CEE9406AFB96F /* SearchRequestCoordinator.h */,
+				D2A941ACB9F15448605EC018 /* SearchRequestCoordinator.m */,
+				F8E48ED505C41CDF6B45533D /* SearchService.h */,
+				993BC2626C2DC25B91AECAE1 /* SearchViewController.h */,
+				2E4F694E07CE8E43AD854755 /* SearchViewController.m */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		118C8FDD06192FEBA1725ACB /* Spotify */ = {
+			isa = PBXGroup;
+			children = (
+				4745655BD7AAD175CD1D600A /* AppDelegate.h */,
+				68686DEBE75E0761494EDBE4 /* AppDelegate.m */,
+				018042450F2BB0B40E69AA4E /* Info.plist */,
+				BC087C620E493AE804DF7D34 /* main.m */,
+				0041B10EECA8762DFEF3C9F3 /* SceneDelegate.h */,
+				108B5F2737B6B8BCF9E36DB4 /* SceneDelegate.m */,
+				E2F2B5F3A9B2932A065287A9 /* ViewController.h */,
+				038427986920CB7C3617EA4C /* ViewController.m */,
+				8A185E38225E4716296D3779 /* Auth */,
+				A66D0FE54CF6E7F9CA525B23 /* Home */,
+				BD6AFC074C23EC2939E046B0 /* Library */,
+				F19498D455FC0BCA144B917D /* Networking */,
+				FFEC377C5C255D3EE96AA36B /* Player */,
+				0885838D90D51387CF6751F1 /* Search */,
+				81F0DF04DCA70B100D5F5B59 /* Tabs */,
+				2E35B4B8C19122CF5E1EC08C /* Theme */,
+				040138487A5CD42ED5F4D713 /* Welcome */,
+			);
+			path = Spotify;
+			sourceTree = "<group>";
+		};
+		16F4B22EF288D87D0AB86E3B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F1A289801182B08EFFC72153 /* AuthUITests.m */,
+				2DB3DB671CA89FBB5BA560B4 /* PlayerUITests.m */,
+				E8BD83D27BFC9B855128712D /* SearchUITests.m */,
+			);
+			name = UI;
+			path = SpotifyTests/UI;
+			sourceTree = "<group>";
+		};
+		2169EF27FF0539CA2F54B2EB /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				D94A933A88039140BCFBBDAA /* CloudSearch.json */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		2253BBEB3DBAA9CAACDCE8F5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E280E7ECB68258F890C6CD6 /* Spotify.app */,
+				DB2BBD29EDB486CE7AA403DE /* SpotifyTests.xctest */,
+				2860F72AD5ADE7ABA5B7C161 /* SpotifyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E35B4B8C19122CF5E1EC08C /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				49673F850FE3F6D54223267F /* Brand.xcassets */,
+				B1F6EF7ABAEDB7D43C08E75E /* SpotifyFilterButton.h */,
+				84A4693C424A55ADE1B99AF9 /* SpotifyFilterButton.m */,
+				957FFDC54BC6DE88AB765C3E /* SpotifyTheme.h */,
+				DAEFA73538F075AE5B715CF6 /* SpotifyTheme.m */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		49B7492229D0370790D8113C /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				59DC9D3C0A4AA5430DA66C47 /* AuthCredential.h */,
+				8E02A8EEB0A86920ED5DFCBA /* AuthCredential.m */,
+				34B1B6A750EE1EC8346DC4B8 /* AuthSecretStore.h */,
+				7D311D3229EA115C7B0F8C4D /* AuthSecretStore.m */,
+				3A692C44A704B8266581CA19 /* LocalAuthService.h */,
+				D646FE5F936A47748BDA43C7 /* LocalAuthService.m */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		52A3B2B2A13C29EFE7E26015 = {
+			isa = PBXGroup;
+			children = (
+				118C8FDD06192FEBA1725ACB /* Spotify */,
+				EE22D5FAFD50CCACFC4447E8 /* SpotifyTests */,
+				16F4B22EF288D87D0AB86E3B /* UI */,
+				2253BBEB3DBAA9CAACDCE8F5 /* Products */,
+				8B297A75461198AB851DC4E8 /* Pods */,
+				530D09254510E443EA8D90FE /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		530D09254510E443EA8D90FE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				75BEABCB6060C012EEAF9529 /* libPods-Spotify.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5F087FA042C51D05DA8B95FB /* Forms */ = {
+			isa = PBXGroup;
+			children = (
+				CD9C1ACDE533A291AD6FF448 /* AuthAvatarView.h */,
+				4344AB83A86801E3794C982D /* AuthAvatarView.m */,
+				CEA5456AE2E5C97E45CB00D3 /* AuthFormView.h */,
+				45C7B680BCF619DEE9B5A953 /* AuthFormView.m */,
+				3F24054837D676052E0AD7E8 /* AuthFormViewController.h */,
+				FF35FB620E5646A7E21A4647 /* AuthFormViewController.m */,
+				11E921BEE1996059A4B3EECD /* ProfileViewController.h */,
+				0B47B161B5B2FB6560680D53 /* ProfileViewController.m */,
+			);
+			path = Forms;
+			sourceTree = "<group>";
+		};
+		81F0DF04DCA70B100D5F5B59 /* Tabs */ = {
+			isa = PBXGroup;
+			children = (
+				48FDEA0DFE46708ADE1E29BD /* RootViewController.h */,
+				858884EB2303BD05938EA47B /* RootViewController.m */,
+			);
+			path = Tabs;
+			sourceTree = "<group>";
+		};
+		8A185E38225E4716296D3779 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				C2AAC17B8F7E257F69F7A7E6 /* AuthService.h */,
+				CB7E651B9949F417038AA112 /* NCMAccountService.h */,
+				C9C08A77A8D6BA15FAA5D68A /* NCMAccountService.m */,
+				E863AAE246D246AC04CA17B6 /* NCMCookieStore.h */,
+				89AC69D5C1C2C5D6027F4CE2 /* NCMCookieStore.m */,
+				B4C49ECC3AF5F803755568A3 /* NCMQRLoginFlow.h */,
+				D63F855173ADF1A64ABA9800 /* NCMQRLoginFlow.m */,
+				6D73726D3256FD725FA758A3 /* NCMQRLoginViewController.h */,
+				540BAAAEBC6726357E93DAF8 /* NCMQRLoginViewController.m */,
+				5F087FA042C51D05DA8B95FB /* Forms */,
+				49B7492229D0370790D8113C /* Local */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		8B297A75461198AB851DC4E8 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				09C5D98E08FBEDF8CE252DBD /* Pods-Spotify.debug.xcconfig */,
+				DAAE01AE5D2432899A0802B3 /* Pods-Spotify.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A66D0FE54CF6E7F9CA525B23 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D44AC99EB617415C17B22547 /* HomeFilterBar.h */,
+				471513C4312DE6FA5732895A /* HomeFilterBar.m */,
+				3DD682FD965B083364CCC05C /* HomeViewController.h */,
+				54762C52604EF03EA2DE4227 /* HomeViewController.m */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		BD6AFC074C23EC2939E046B0 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				131505DEE1478A8ADAF2689C /* LibraryDiscoveryController.h */,
+				8EE8D6664B88E8A1822452D6 /* LibraryDiscoveryController.m */,
+				9597FC0D8A725146AA961702 /* LibraryDrawerController.h */,
+				C1FA5AA788F124A4C5CBAF3C /* LibraryDrawerController.m */,
+				C0CEAD86CEDDE9AE75CEA506 /* LibraryEntryCell.h */,
+				3627BBA265D3C1D5B39A36A9 /* LibraryEntryCell.m */,
+				86818B4923CC9387E83CFD79 /* LibrarySearch.h */,
+				EF908FCD290F9D0360F27630 /* LibrarySearch.m */,
+				B5E5139D4D1CB9094AEC9E8E /* LibraryStore.h */,
+				08982002603E879A94DD95E7 /* LibraryStore.m */,
+				6073BC002DA475F0570CCFE3 /* LibraryViewController.h */,
+				0D5694517B7A977A00B86E0D /* LibraryViewController.m */,
+				F3587D69846326D000FA6F12 /* NCMLibraryService.h */,
+				0A0C38BC8A66161470C24194 /* NCMLibraryService.m */,
+				03503BED29AF4955AA182952 /* NCMLikedSongsRepository.h */,
+				80F0D4695C3AA66FD7BB3B1E /* NCMLikedSongsRepository.m */,
+				836AF65DDA9AF45DE8407B10 /* NCMPlaylistRepository.h */,
+				769074908F8299B116A5E608 /* NCMPlaylistRepository.m */,
+				7A68A51DAA23ABCCCA0DD4C0 /* PlaylistHeaderView.h */,
+				69A82E06E801B261A8FFAEFC /* PlaylistHeaderView.m */,
+				9C5D261841F65C7EBC8ADA10 /* PlaylistPickerViewController.h */,
+				409EAC93C0FDAABF1182F551 /* PlaylistPickerViewController.m */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		EE22D5FAFD50CCACFC4447E8 /* SpotifyTests */ = {
+			isa = PBXGroup;
+			children = (
+				A64B2438B04729F2386AF419 /* LibraryStoreTests.m */,
+				4C2A9BC3DA0243BC7A9EA1E4 /* LocalAuthServiceTests.m */,
+				9D921A35AE112F33CA4FED0F /* MediaRepositoryTests.m */,
+				766E74F58D79E5C9F1CEFA4C /* NCMAccountTests.m */,
+				5A5A8E96789D2CD3E95CD838 /* NCMSongSearchTests.m */,
+				0A69ABEA8082AB32C81F1AFD /* PlaybackQueueTests.m */,
+				9B3ED1B55630F9BA6D89B3CD /* SearchRequestCoordinatorTests.m */,
+				F59ECA8EDB57CE5BC4F80C2A /* SpotifyTests.m */,
+				2169EF27FF0539CA2F54B2EB /* Fixtures */,
+			);
+			path = SpotifyTests;
+			sourceTree = "<group>";
+		};
+		F19498D455FC0BCA144B917D /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				E83E79DE481B89BD2275CDA4 /* NCMAPIClient.h */,
+				D9E519E4E2588754FC11DECE /* NCMAPIClient.m */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		FFEC377C5C255D3EE96AA36B /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				F0FD98CF4FD0DC6936588D70 /* FakePlaybackService.h */,
+				294E2B4DDBB41F3C33F77404 /* FakePlaybackService.m */,
+				0F3ED7147BAF69B817902DB6 /* LyricAudioMeter.h */,
+				31F6F8995736A72C53A86F37 /* LyricAudioMeter.m */,
+				91644ADC9242ECBCC896C925 /* MediaRepository.h */,
+				BE13420B304393B1280E3300 /* MediaRepository.m */,
+				03886D2925DAA62E5B95B300 /* MiniPlayerView.h */,
+				49BF36262B9EFA12A19704AF /* MiniPlayerView.m */,
+				D239AE45B47C1F6C4653FE79 /* NowPlayingViewController.h */,
+				E5118D7E4B0E82239466C1E6 /* NowPlayingViewController.m */,
+				413CBF8A76691CF2D8D72914 /* PlaybackService.h */,
+				97E98F96944E2F1351C9BCD8 /* PlaybackService.m */,
+				EF80BF0EFED28126C8E707FD /* PlayerArtistCard.h */,
+				BD3800347C1DECDBD94A4544 /* PlayerArtistCard.m */,
+				521CACD18AF1FAA04F399794 /* PlayerArtworkView.h */,
+				A96E059F837AE2DAA16D04F6 /* PlayerArtworkView.m */,
+				FE3EEB29D0CC3C897A3DE84C /* PlayerLyricsController.h */,
+				15434128B4C1FB7B2BD7FDA0 /* PlayerLyricsController.m */,
+				5C0F5B8DFDF62981C493FC96 /* PlayerProgressControl.h */,
+				DC68BE836ED5C3B0578E33A3 /* PlayerProgressControl.m */,
+				B2B60079F66A909218EF4D92 /* PlayerSheetController.h */,
+				3FD492A000C2D570EE6CE4AB /* PlayerSheetController.m */,
+				A15A50A8EECFDBAC67854957 /* PlayerTimerController.h */,
+				84C5A7B8FAF043386AF460BB /* PlayerTimerController.m */,
+				725F906FF47F1103DB54BA29 /* PlayerTransitionController.h */,
+				13C9A828C9D82B49A5134CC4 /* PlayerTransitionController.m */,
+				17C44D5E3823E3F04995AFB1 /* SystemMusicSession.h */,
+				0A5E2856F9266AD87926069F /* SystemMusicSession.m */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12E4965914E4A2C0FC567472 /* SpotifyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F128D08434619EFC3B25874 /* Build configuration list for PBXNativeTarget "SpotifyUITests" */;
+			buildPhases = (
+				07C23ADC1297FC7FFAEF9684 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BC67B5BA26C43A3B067A69B /* PBXTargetDependency */,
+			);
+			name = SpotifyUITests;
+			productName = SpotifyUITests;
+			productReference = 2860F72AD5ADE7ABA5B7C161 /* SpotifyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		5D63E80D0435486A792CE0C9 /* SpotifyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 67A39A236E56A92B053CB2AC /* Build configuration list for PBXNativeTarget "SpotifyTests" */;
+			buildPhases = (
+				F763CF11B0A5EC49351E05BD /* Sources */,
+				670FCFAC36232D69D9F3849C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAC1F04B35B941F1A9DFEA39 /* PBXTargetDependency */,
+			);
+			name = SpotifyTests;
+			productName = SpotifyTests;
+			productReference = DB2BBD29EDB486CE7AA403DE /* SpotifyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8569F695371BD26E3EF8CDA0 /* Spotify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E612AF1BB153E6B879CEF436 /* Build configuration list for PBXNativeTarget "Spotify" */;
+			buildPhases = (
+				1F5138167BDF44C16BE7BD05 /* [CP] Check Pods Manifest.lock */,
+				92ED9F2932D2AA980EB746FC /* Configure local API host */,
+				B091BD62C4D999F1E9F9B1CC /* Sources */,
+				56DF9ECB53817D8C2356986D /* Resources */,
+				6B8A3F8717E743197AD31048 /* Frameworks */,
+				5FCC9AC947CDD4CC34505CF3 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Spotify;
+			productName = Spotify;
+			productReference = 7E280E7ECB68258F890C6CD6 /* Spotify.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		14504BF61CB0D7D8671AA52F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					12E4965914E4A2C0FC567472 = {
+						DevelopmentTeam = 7L85RBZCY7;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8569F695371BD26E3EF8CDA0;
+					};
+					5D63E80D0435486A792CE0C9 = {
+						DevelopmentTeam = 7L85RBZCY7;
+						ProvisioningStyle = Automatic;
+					};
+					8569F695371BD26E3EF8CDA0 = {
+						DevelopmentTeam = 7L85RBZCY7;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9F9326EB5C724E2EF486E300 /* Build configuration list for PBXProject "Spotify" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 52A3B2B2A13C29EFE7E26015;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2253BBEB3DBAA9CAACDCE8F5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8569F695371BD26E3EF8CDA0 /* Spotify */,
+				5D63E80D0435486A792CE0C9 /* SpotifyTests */,
+				12E4965914E4A2C0FC567472 /* SpotifyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		56DF9ECB53817D8C2356986D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2A04067A708E8F1586A4ACE /* Brand.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670FCFAC36232D69D9F3849C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				461CAD0D0734BA52DF31E14F /* CloudSearch.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1F5138167BDF44C16BE7BD05 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Spotify-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5FCC9AC947CDD4CC34505CF3 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Spotify/Pods-Spotify-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Spotify/Pods-Spotify-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Spotify/Pods-Spotify-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		92ED9F2932D2AA980EB746FC /* Configure local API host */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Configure local API host";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/NCMHost.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$SRCROOT/scripts/write-api-host.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		07C23ADC1297FC7FFAEF9684 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D96501644CF905ACED125FD8 /* AuthUITests.m in Sources */,
+				460F2288334CACCD01A8F1D1 /* PlayerUITests.m in Sources */,
+				662A248529611834E85F2F02 /* SearchUITests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B091BD62C4D999F1E9F9B1CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B268F762E2DD562D285068A5 /* AppDelegate.m in Sources */,
+				B0CB8AA02232537764D78016 /* AuthAvatarView.m in Sources */,
+				F04D09A3601CEBA09360790B /* AuthCredential.m in Sources */,
+				3AC1822271334034362E7C17 /* AuthFormView.m in Sources */,
+				B047E7D4F3079A3C622FC87A /* AuthFormViewController.m in Sources */,
+				E4BCF71F40536A9CA62E3BB7 /* AuthSecretStore.m in Sources */,
+				0B6E5AD6C9850FCBB2DC4689 /* FakePlaybackService.m in Sources */,
+				F95D097089CDC4B72FB96059 /* FakeSearchService.m in Sources */,
+				8D6B16A484810930A646A031 /* HomeFilterBar.m in Sources */,
+				53D01CA0AD2D673ADDA36BDD /* HomeViewController.m in Sources */,
+				D1A71F68AF2B6FE5119D0FCA /* LibraryDiscoveryController.m in Sources */,
+				EFB45DE4846834E452F9B0C0 /* LibraryDrawerController.m in Sources */,
+				B10F09437A6379E525495B17 /* LibraryEntryCell.m in Sources */,
+				9CDE9AF7BD28047A75A40BD9 /* LibrarySearch.m in Sources */,
+				2C1E123AC466DBC7183BD26E /* LibraryStore.m in Sources */,
+				6318B4FB57EED7F5AE41ACFD /* LibraryViewController.m in Sources */,
+				B959D5AB397B2E5BCBDD812A /* LocalAuthService.m in Sources */,
+				43CCF92C265C2E520DAF8990 /* LyricAudioMeter.m in Sources */,
+				68642D0EB8674519174C749F /* MediaRepository.m in Sources */,
+				4CDD49FB1C14D34AF360FE27 /* MiniPlayerView.m in Sources */,
+				D054F7983706FA09822F0440 /* NCMAPIClient.m in Sources */,
+				8F42068F91A6C4999D2C5C60 /* NCMAccountService.m in Sources */,
+				8CB5C55DE8BF41A278A8ADDC /* NCMCookieStore.m in Sources */,
+				0EA39BCE240330AEAB8CF657 /* NCMLibraryService.m in Sources */,
+				201B1E4AE61362CB3F0A9880 /* NCMLikedSongsRepository.m in Sources */,
+				FA037F74CC49E2E3E12CEDB8 /* NCMPlaylistRepository.m in Sources */,
+				B5C40DEFC8B6C40F62325339 /* NCMQRLoginFlow.m in Sources */,
+				BE24F06622D45EA1BC924668 /* NCMQRLoginViewController.m in Sources */,
+				277FE7D85C59B13035911F2F /* NCMSearchModels.m in Sources */,
+				6426F12E841393A861FA92F3 /* NCMSearchService.m in Sources */,
+				0746970F7431023FAA2B1C0A /* NowPlayingViewController.m in Sources */,
+				9465FED98A58A3CF60B66C97 /* PlaybackService.m in Sources */,
+				F128B0910B4985FE5856CA27 /* PlayerArtistCard.m in Sources */,
+				7D1D7329C25456BC9CF2279F /* PlayerArtworkView.m in Sources */,
+				5D2F6C64DA3B9A2EE2F330A9 /* PlayerLyricsController.m in Sources */,
+				412F3F638425C8988187D12F /* PlayerProgressControl.m in Sources */,
+				5B067AE9EE6F67D7BA6BEF70 /* PlayerSheetController.m in Sources */,
+				F44FFC62F5917466ED5C3252 /* PlayerTimerController.m in Sources */,
+				97AC2282FCA982D8D31D0B30 /* PlayerTransitionController.m in Sources */,
+				E276BE0CC86CB66DE5F3E5B2 /* PlaylistHeaderView.m in Sources */,
+				0B3DDE8D22484AF762349D21 /* PlaylistPickerViewController.m in Sources */,
+				5D151F17D64AF44409EFA72B /* ProfileViewController.m in Sources */,
+				B37F38A32D57A9B254FF769D /* RootViewController.m in Sources */,
+				3C59A970611FA8B3BAE8B1C1 /* SceneDelegate.m in Sources */,
+				5DC21F69DB20B6C6EA645BEA /* SearchBrowseView.m in Sources */,
+				16EFB98150C6025DC2BB2F7D /* SearchFilterBar.m in Sources */,
+				8143243B8660A9623734C1FA /* SearchItem.m in Sources */,
+				2E380E5D469FFDABBF8BDC0D /* SearchItemCell.m in Sources */,
+				01A512C5A5BCDF0B939BDC06 /* SearchKeywordCell.m in Sources */,
+				6AC732C9957F58119C357A67 /* SearchListStatusView.m in Sources */,
+				170151FE2DD613F603C75114 /* SearchRepository.m in Sources */,
+				029BD09CD340E5A588BCBE41 /* SearchRequestCoordinator.m in Sources */,
+				0854E9D32E4098A7603337AB /* SearchViewController.m in Sources */,
+				7FE196DE4230C554BEFDCF7D /* SpotifyFilterButton.m in Sources */,
+				09E53384EE6E1B22088BC590 /* SpotifyTheme.m in Sources */,
+				E5E8BA5B6C8112FB2B025723 /* SystemMusicSession.m in Sources */,
+				AD4FC7A14519C6EBD31DD2D4 /* ViewController.m in Sources */,
+				248D7008A1848750C0ECEFFB /* WelcomeViewController.m in Sources */,
+				735CA413AE050A28B3471BA4 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F763CF11B0A5EC49351E05BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC431DBC5E1DADE3FE35166F /* LibraryStoreTests.m in Sources */,
+				D13C486AC63B7B09A83ACB8C /* LocalAuthServiceTests.m in Sources */,
+				87EE916C764BD773C548F7BC /* MediaRepositoryTests.m in Sources */,
+				601F253861AC3C5B7212B0F6 /* NCMAccountTests.m in Sources */,
+				A84FA55A37D751A1CAA76D90 /* NCMSongSearchTests.m in Sources */,
+				DEECFB8858E16AEBC036D42F /* PlaybackQueueTests.m in Sources */,
+				2A519F254668E93E9372C556 /* SearchRequestCoordinatorTests.m in Sources */,
+				3EF9FC71650E472662FCB937 /* SpotifyTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2BC67B5BA26C43A3B067A69B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8569F695371BD26E3EF8CDA0 /* Spotify */;
+			targetProxy = 22226B2AA71BB20EB9A2365E /* PBXContainerItemProxy */;
+		};
+		FAC1F04B35B941F1A9DFEA39 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8569F695371BD26E3EF8CDA0 /* Spotify */;
+			targetProxy = B0305809C8D96066183EF6A1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06481662A4D2BD2494451C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7L85RBZCY7;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3C60AD91E49A70A2187EA619 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAAE01AE5D2432899A0802B3 /* Pods-Spotify.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = Spotify/Simulator.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Spotify/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5A5BFD6621D6987955080846 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7L85RBZCY7;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		67EE4C2C78DB3DF2521BAA55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Spotify;
+			};
+			name = Debug;
+		};
+		71F10FF00819AEBD18AF6FB7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spotify.app/Spotify";
+			};
+			name = Debug;
+		};
+		7313E2C93F41E7A59F12C2E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 09C5D98E08FBEDF8CE252DBD /* Pods-Spotify.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = Spotify/Simulator.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Spotify/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B170F300F5E9BB066D4A8FF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Spotify;
+			};
+			name = Release;
+		};
+		DE93420E133926CE24BA3921 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fanyli.spotify.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spotify.app/Spotify";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F128D08434619EFC3B25874 /* Build configuration list for PBXNativeTarget "SpotifyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67EE4C2C78DB3DF2521BAA55 /* Debug */,
+				B170F300F5E9BB066D4A8FF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		67A39A236E56A92B053CB2AC /* Build configuration list for PBXNativeTarget "SpotifyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71F10FF00819AEBD18AF6FB7 /* Debug */,
+				DE93420E133926CE24BA3921 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9F9326EB5C724E2EF486E300 /* Build configuration list for PBXProject "Spotify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A5BFD6621D6987955080846 /* Debug */,
+				06481662A4D2BD2494451C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E612AF1BB153E6B879CEF436 /* Build configuration list for PBXNativeTarget "Spotify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7313E2C93F41E7A59F12C2E1 /* Debug */,
+				3C60AD91E49A70A2187EA619 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 14504BF61CB0D7D8671AA52F /* Project object */;
+}
